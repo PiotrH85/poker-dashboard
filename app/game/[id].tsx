@@ -36,7 +36,8 @@ export default function GameScreen() {
           title: room.name,
           headerRight: () => (
             <Pressable
-              hitSlop={10}
+              hitSlop={14}
+              style={{ padding: 8, marginRight: 4 }}
               onPress={() =>
                 confirmAlert(
                   'Anulować grę?',

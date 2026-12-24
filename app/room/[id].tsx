@@ -54,14 +54,15 @@ export default function RoomScreen() {
           title: room.name,
           headerRight: () => (
             <Pressable
-              hitSlop={10}
+              hitSlop={14}
+              style={{ padding: 8, marginRight: 4 }}
               onPress={() => {
                 setRoomName(room.name);
                 setRoomBuyIn(moneyToInput(room.defaultBuyIn));
                 setSettingsOpen(true);
               }}
             >
-              <Ionicons name="settings-outline" size={22} color={colors.text} />
+              <Ionicons name="settings-outline" size={24} color={colors.text} />
             </Pressable>
           ),
         }}
