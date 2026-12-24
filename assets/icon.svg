@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="felt" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#2fa067"/>
+      <stop offset="1" stop-color="#0f4d30"/>
+    </radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#felt)"/>
+  <!-- żeton -->
+  <circle cx="512" cy="512" r="330" fill="#d9b44a"/>
+  <g fill="#f6e7b4">
+    <rect x="487" y="182" width="50" height="110" rx="12"/>
+    <rect x="487" y="732" width="50" height="110" rx="12"/>
+    <rect x="182" y="487" width="110" height="50" rx="12"/>
+    <rect x="732" y="487" width="110" height="50" rx="12"/>
+    <rect x="487" y="182" width="50" height="110" rx="12" transform="rotate(45 512 512)"/>
+    <rect x="487" y="732" width="50" height="110" rx="12" transform="rotate(45 512 512)"/>
+    <rect x="182" y="487" width="110" height="50" rx="12" transform="rotate(45 512 512)"/>
+    <rect x="732" y="487" width="110" height="50" rx="12" transform="rotate(45 512 512)"/>
+  </g>
+  <circle cx="512" cy="512" r="215" fill="#0c1210"/>
+  <!-- pik -->
+  <path fill="#eef3f0" d="M512 360 C 470 420, 380 470, 380 545 C 380 600, 425 635, 470 635 C 488 635, 500 630, 505 625 C 500 660, 485 685, 455 700 L 569 700 C 539 685, 524 660, 519 625 C 524 630, 536 635, 554 635 C 599 635, 644 600, 644 545 C 644 470, 554 420, 512 360 Z"/>
+</svg>

@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Poker Dashboard",
+    "slug": "poker-dashboard",
+    "scheme": "pokerdashboard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0c1210",
+    "icon": "./assets/icon.png",
+    "web": {
+      "output": "single",
+      "bundler": "metro",
+      "name": "Poker Dashboard",
+      "shortName": "Poker",
+      "themeColor": "#0c1210",
+      "backgroundColor": "#0c1210",
+      "favicon": "./public/icon-192.png"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pokerdashboard.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Aplikacja używa aparatu, aby zrobić zdjęcie gracza.",
+        "NSPhotoLibraryUsageDescription": "Aplikacja używa galerii, aby wybrać zdjęcie gracza."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Aplikacja używa aparatu, aby zrobić zdjęcie gracza.",
+          "photosPermission": "Aplikacja używa galerii, aby wybrać zdjęcie gracza."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false,
+      "baseUrl": "/poker-dashboard"
+    }
+  }
+}
