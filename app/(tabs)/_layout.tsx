@@ -38,6 +38,13 @@ export default function TabsLayout() {
           tabBarIcon: ({ color, size }) => <Ionicons name="stats-chart" color={color as string} size={size} />,
         }}
       />
+      <Tabs.Screen
+        name="rules"
+        options={{
+          title: 'Zasady',
+          tabBarIcon: ({ color, size }) => <Ionicons name="book" color={color as string} size={size} />,
+        }}
+      />
     </Tabs>
   );
 }
